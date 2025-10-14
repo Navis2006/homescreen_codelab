@@ -73,8 +73,8 @@ struct NewsWidgetsEntryView : View {
 
   var body: some View {
     VStack {
-        Text(entry.title).font(Font.custom("Chewy", size: 13))
-        Text(entry.description).font(.system(size: 12)).padding(10)
+        Text(entry.title).font(Font.custom("Chewy", size: 13)).foregroundColor(.black)
+        Text(entry.description).font(.system(size: 12)).padding(10).foregroundColor(.black)
         // New: add the ChartImage to the NewsWidgetEntryView
         ChartImage
     }
